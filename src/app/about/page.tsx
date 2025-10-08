@@ -36,12 +36,12 @@ const page = () => {
 
           <div className="grid md:grid-cols-2 gap-8 mb-16">
             <div className="bg-gradient-to-br from-emerald-500 to-teal-600 rounded-3xl p-8 text-white">
-              <div className="text-5xl mb-4">🌍</div>
+              
               <h4 className="text-2xl font-bold mb-3">Our Vision</h4>
               <p className="text-emerald-50">A world where every traveler becomes a guardian of nature, protecting the beautiful places they visit.</p>
             </div>
             <div className="bg-gradient-to-br from-teal-500 to-cyan-600 rounded-3xl p-8 text-white">
-              <div className="text-5xl mb-4">🎯</div>
+              
               <h4 className="text-2xl font-bold mb-3">Our Mission</h4>
               <p className="text-teal-50">Make sustainable travel accessible, affordable, and unforgettable for everyone around the world.</p>
             </div>

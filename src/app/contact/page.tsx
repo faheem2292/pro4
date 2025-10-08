@@ -27,28 +27,28 @@ const page = () => {
           {/* Contact Info Cards on Top */}
           <div className="grid md:grid-cols-3 gap-6 mb-12">
             <div className="bg-white border-2 border-emerald-300 rounded-2xl p-6 text-center hover:border-emerald-500 transition-all">
-              <div className="w-16 h-16 bg-emerald-100 rounded-full mx-auto mb-4 flex items-center justify-center text-3xl">📞</div>
+              <div className="w-16 h-16 bg-emerald-100 rounded-full mx-auto mb-4 flex items-center justify-center text-3xl">C</div>
               <h4 className="text-lg font-bold text-emerald-900 mb-2">Call Us</h4>
               <p className="text-gray-600 text-sm mb-1">+1 (800) ECO-TRIP</p>
               <p className="text-gray-500 text-xs">Mon-Sat: 8am-8pm EST</p>
             </div>
 
             <div className="bg-white border-2 border-teal-300 rounded-2xl p-6 text-center hover:border-teal-500 transition-all">
-              <div className="w-16 h-16 bg-teal-100 rounded-full mx-auto mb-4 flex items-center justify-center text-3xl">✉️</div>
+              <div className="w-16 h-16 bg-teal-100 rounded-full mx-auto mb-4 flex items-center justify-center text-3xl">M</div>
               <h4 className="text-lg font-bold text-emerald-900 mb-2">Email Us</h4>
               <p className="text-gray-600 text-sm mb-1">hello@ecotravel.com</p>
               <p className="text-gray-500 text-xs">Response within 24hrs</p>
             </div>
 
             <div className="bg-white border-2 border-green-300 rounded-2xl p-6 text-center hover:border-green-500 transition-all">
-              <div className="w-16 h-16 bg-green-100 rounded-full mx-auto mb-4 flex items-center justify-center text-3xl">📍</div>
+              <div className="w-16 h-16 bg-green-100 rounded-full mx-auto mb-4 flex items-center justify-center text-3xl">v</div>
               <h4 className="text-lg font-bold text-emerald-900 mb-2">Visit Office</h4>
               <p className="text-gray-600 text-sm mb-1">456 Green Avenue</p>
               <p className="text-gray-500 text-xs">Portland, OR 97204</p>
             </div>
           </div>
 
-          {/* Contact Form Full Width */}
+         
           <div className="bg-gradient-to-br from-emerald-500 to-teal-600 rounded-3xl p-12">
             <div className="max-w-3xl mx-auto">
               <h3 className="text-3xl font-bold text-white mb-8 text-center">Send us a Message</h3>
@@ -81,7 +81,7 @@ const page = () => {
                   placeholder="Tell us about your dream eco-adventure..."
                 ></textarea>
                 <button className="w-full bg-white text-emerald-700 py-4 rounded-xl font-bold text-lg hover:bg-emerald-50 transition-all shadow-lg">
-                  Send Message 🌿
+                  Send Message 
                 </button>
               </form>
             </div>

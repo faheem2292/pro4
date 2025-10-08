@@ -4,7 +4,7 @@ import Image from 'next/image'
 const page = () => {
   return (
     <div className="min-h-screen bg-gradient-to-b from-emerald-50 to-teal-50">
-      {/* Header with different style */}
+     
       <header className="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-emerald-100">
         <div className="container mx-auto px-6 py-4 flex justify-between items-center">
           <h1 className="text-3xl font-bold text-emerald-700">🌿 EcoTravel</h1>
@@ -19,7 +19,7 @@ const page = () => {
         </div>
       </header>
 
-      {/* Hero with Image Background Effect */}
+    
       <section className="relative py-32 px-6">
         <div className="container mx-auto">
           <div className="max-w-3xl">
@@ -46,12 +46,12 @@ const page = () => {
         <div className="absolute top-20 right-10 w-96 h-96 bg-gradient-to-br from-emerald-200 to-teal-300 rounded-full opacity-20 blur-3xl"></div>
       </section>
 
-      {/* Destinations Grid */}
+     
       <section className="py-16 px-6 bg-white">
         <div className="container mx-auto">
           <h3 className="text-4xl font-bold text-center text-emerald-900 mb-12">Featured Eco Destinations</h3>
           <div className="grid md:grid-cols-3 gap-6">
-            {/* Card 1: Costa Rica */}
+          
             <div className="group relative overflow-hidden rounded-2xl h-80">
               <Image
                 src="/fff.jpg"
@@ -65,7 +65,7 @@ const page = () => {
                 <p className="text-sm opacity-90">100% Carbon Neutral Trip</p>
               </div>
             </div>
-            {/* Card 2: Iceland */}
+          
             <div className="group relative overflow-hidden rounded-2xl h-80">
               <Image
                 src="/vvv.jfif"
@@ -97,7 +97,7 @@ const page = () => {
         </div>
       </section>
 
-      {/* Why Choose Us - Different Layout */}
+      
       <section className="py-20 px-6 bg-gradient-to-br from-emerald-100 to-teal-100">
         <div className="container mx-auto max-w-5xl">
           <h3 className="text-4xl font-bold text-emerald-900 mb-16 text-center">Why Travel Green?</h3>
@@ -133,7 +133,7 @@ const page = () => {
         </div>
       </section>
 
-      {/* Stats Section */}
+   
       <section className="py-20 px-6 bg-emerald-800 text-white">
         <div className="container mx-auto">
           <div className="grid md:grid-cols-4 gap-8 text-center">
@@ -157,7 +157,7 @@ const page = () => {
         </div>
       </section>
 
-      {/* Footer */}
+    
       <footer className="bg-emerald-950 text-white py-12 px-6">
         <div className="container mx-auto text-center">
           <div className="text-3xl font-bold mb-4">🌿 EcoTravel</div>
